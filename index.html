@@ -1,0 +1,667 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Английский: журнал и шпаргалки</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrap">
+
+<p class="eyebrow">Занятия · понедельник и четверг, 16:00</p>
+<h1>Английский</h1>
+<p class="lede">Успехи и разбор ошибок по записям занятий. Конспекты уроков и шпаргалки - на соседних страницах.</p>
+
+<div class="pagenav">
+  <a href="index.html" aria-current="page">Успехи и ошибки</a>
+  <a href="konspekty.html">Конспекты</a>
+  <a href="shpargalki.html">Шпаргалки</a>
+</div>
+<div class="status">
+  <div class="who">
+    <div class="top"><span class="nm">Ирина</span><span class="lvl">B1+</span></div>
+    <table class="prog">
+      <tr><th></th><th>сейчас</th><th>в среднем</th><th></th></tr>
+      <tr><td>ошибок на 10 мин</td><td class="now">7</td><td class="avg">16</td><td><span class="down">↑</span></td></tr><tr><td>доля речи</td><td class="now">17%</td><td class="avg">21%</td><td><span class="down">↓</span></td></tr><tr><td>минут за урок</td><td class="now">9,5</td><td class="avg">9,3</td><td><span class="down">↓</span></td></tr>
+      <tr><td>домашняя работа</td><td class="now">31/40</td><td class="avg">—</td><td></td></tr>
+    </table>
+    <p class="cmt">Короткие условия строит верно. В длинном ответе дважды вернулось will после if.</p>
+  </div>
+  <div class="who">
+    <div class="top"><span class="nm">Иван</span><span class="lvl">B1</span></div>
+    <table class="prog">
+      <tr><th></th><th>сейчас</th><th>в среднем</th><th></th></tr>
+      <tr><td>ошибок на 10 мин</td><td class="now">4</td><td class="avg">11</td><td><span class="up">↓</span></td></tr><tr><td>доля речи</td><td class="now">38%</td><td class="avg">23%</td><td><span class="up">↑</span></td></tr><tr><td>минут за урок</td><td class="now">21,1</td><td class="avg">12,2</td><td><span class="up">↑</span></td></tr>
+      <tr><td>домашняя работа</td><td class="now">—</td><td class="avg">—</td><td></td></tr>
+    </table>
+    <p class="cmt">Разворачивает аргументы. Из повторяемого: spend time + -ing и предлоги времени.</p>
+  </div>
+</div>
+<div class="course">
+  <span><b>Занятий:</b> 15</span>
+  <span><b>Курс:</b> intermediate</span>
+  <span><b>Расписание:</b> понедельник и четверг, 16:00</span>
+  <span><b>Последнее:</b> 2026-11-26</span>
+  <span><b>Дальше:</b> деньги и счастье, возможны идиомы о деньгах</span>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="switch" role="group" aria-label="Чей разбор показывать">
+  <button type="button" id="btn-irina" aria-pressed="true">Ирина</button>
+  <button type="button" id="btn-ivan" aria-pressed="false">Иван</button>
+</div>
+
+<section id="uspehi" style="margin-top:34px">
+  <div class="sechead">
+    <h2>Где сейчас</h2>
+    <p>Минуты по занятиям, доля речи и плотность подтверждённых ошибок. Полнота разбора зависит от записи.</p>
+  </div>
+
+  <div class="scroller">
+  <table class="progress-table">
+    <tr><th>Занятие</th><th>Ирина</th><th>Иван</th></tr>
+    <tr><td class="lesson-no">1<span class="sub">28.09</span></td><td><b>7,6</b> мин<span class="sub">19% речи · 28 ош./10 мин</span></td><td><b>9,6</b> мин<span class="sub">24% речи · 19 ош./10 мин</span></td></tr><tr><td class="lesson-no">2<span class="sub">01.10</span></td><td><b>5,5</b> мин<span class="sub">15% речи · 18 ош./10 мин</span></td><td><b>8,1</b> мин<span class="sub">22% речи · 11 ош./10 мин</span></td></tr><tr><td class="lesson-no">3<span class="sub">05.10</span></td><td><b>11,0</b> мин<span class="sub">20% речи · 9 ош./10 мин</span></td><td><b>10,0</b> мин<span class="sub">18% речи · 7 ош./10 мин</span></td></tr><tr><td class="lesson-no">4<span class="sub">08.10</span></td><td><b>12,2</b> мин<span class="sub">43% речи · 16 ош./10 мин</span></td><td>не было</td></tr><tr><td class="lesson-no">5<span class="sub">15.10</span></td><td><b>10,9</b> мин<span class="sub">36% речи · 21 ош./10 мин</span></td><td>не было</td></tr><tr><td class="lesson-no">6<span class="sub">17.10</span></td><td><b>3,9</b> мин<span class="sub">8% речи · 21 ош./10 мин</span></td><td><b>6,4</b> мин<span class="sub">13% речи · 19 ош./10 мин</span></td></tr><tr><td class="lesson-no">7<span class="sub">19.10</span></td><td><b>8,4</b> мин<span class="sub">16% речи · 14 ош./10 мин</span></td><td><b>9,6</b> мин<span class="sub">19% речи · 15 ош./10 мин</span></td></tr><tr><td class="lesson-no">8<span class="sub">22.10</span></td><td><b>7,2</b> мин<span class="sub">12% речи · 11 ош./10 мин</span></td><td><b>17,6</b> мин<span class="sub">30% речи · 9 ош./10 мин</span></td></tr><tr><td class="lesson-no">9<span class="sub">05.11</span></td><td><b>14,0</b> мин<span class="sub">23% речи · 9 ош./10 мин</span></td><td><b>14,7</b> мин<span class="sub">24% речи · 7 ош./10 мин</span></td></tr><tr><td class="lesson-no">10<span class="sub">09.11</span></td><td><b>11,6</b> мин<span class="sub">21% речи · 12 ош./10 мин</span></td><td><b>10,6</b> мин<span class="sub">19% речи · 10 ош./10 мин</span></td></tr><tr><td class="lesson-no">11<span class="sub">12.11</span></td><td><b>9,0</b> мин<span class="sub">15% речи · 13 ош./10 мин</span></td><td><b>11,7</b> мин<span class="sub">20% речи · 13 ош./10 мин</span></td></tr><tr><td class="lesson-no">12<span class="sub">16.11</span></td><td><b>11,4</b> мин<span class="sub">43% речи · 30 ош./10 мин</span></td><td>не было</td></tr><tr><td class="lesson-no">13<span class="sub">19.11</span></td><td><b>7,1</b> мин<span class="sub">12% речи · 18 ош./10 мин</span></td><td><b>13,1</b> мин<span class="sub">23% речи · 13 ош./10 мин</span></td></tr><tr><td class="lesson-no">14<span class="sub">23.11</span></td><td><b>10,4</b> мин<span class="sub">20% речи · 6 ош./10 мин</span></td><td><b>13,9</b> мин<span class="sub">27% речи · 7 ош./10 мин</span></td></tr><tr><td class="lesson-no">15<span class="sub">26.11</span></td><td><b>9,5</b> мин<span class="sub">17% речи · 7 ош./10 мин</span></td><td><b>21,1</b> мин<span class="sub">38% речи · 4 ош./10 мин</span></td></tr>
+  </table>
+  </div>
+  <p class="cmt" style="margin-top:10px">Минуты меряются по записи, и записи разные: занятия 1, 2, 4, 5 - по разделению записи на голоса; занятия 3, 8, 9, 10, 11, 13, 14, 15 - по подсветке активного окна Zoom; занятия 6, 7 - по раздельным аудиодорожкам; занятие 12 - по разметке говорящих из записи Zoom. Рамка считает и паузы внутри реплики, поэтому её минуты выше: на пятую часть против раздельных дорожек и на треть против замера по голосу.</p><p class="cmt" style="margin-top:6px">Занятие 12 прошло один на один, и минуты за него взяты из разметки самого Zoom: она точнее рамки. Доля речи там 43% против 12-21% на занятиях втроём - один на один Ирина говорит в три раза больше. Плотность ошибок за это занятие (30 на 10 минут) с остальными не сравнивайте: там впервые есть чистая запись обоих голосов, и видно то, что раньше терялось в шуме.</p>
+
+  <h3 style="margin-top:28px">Кто сколько говорил · занятие 15, 26.11</h3>
+  <div class="bars">
+    <div class="bar"><span>Анастасия</span><span class="track"><span class="fill" style="width:45%"></span></span><span class="val">25,5 мин</span></div><div class="bar"><span>Иван</span><span class="track"><span class="fill" style="width:38%"></span></span><span class="val">21,1 мин</span></div><div class="bar"><span>Ирина</span><span class="track"><span class="fill mine" style="width:17%"></span></span><span class="val">9,5 мин</span></div>
+  </div>
+  <p class="cmt" style="margin-top:14px">Последняя домашняя работа: Ирина, 31 из 40, 01.10.</p>
+
+  <div data-person="irina">
+    <h3 style="margin-top:28px">Что уже работает</h3>
+    <ul class="good-list">
+      <li><b>Синтаксис не рассыпается.</b> Сложные предложения с придаточными идут свободно: <code>I don't think that Ivan has a free evening, but he can meet his friend and his family</code>.</li>
+      <li><b>Самокоррекция на ходу.</b> <code>my previous co-workers, ex-co-workers, I think</code> - поправила себя сама, без подсказки.</li>
+      <li><b>Свои вопросы строятся верно.</b> В финальном задании придуманы <code>What do you usually do with your friends?</code> и <code>What movie are you watching?</code> - вспомогательные на месте.</li>
+      <li><b>Ответы развёрнутые.</b> Ни одного ответа в одно слово, везде минимум предложение с причиной.</li>
+      <li><b>Правило Continuous выведено в диалоге.</b> На уроке 2 первой назвала разницу: <code>Simple - about usually, continuous - about this moment</code>, и добавила к формуле <code>to be</code>.</li>
+      <li><b>Новую фразу вставляет в речь сразу.</b> На уроке 9 <code>hit it off</code> прозвучало в её собственном предложении через десять минут после разбора.</li>
+      <li><b>Идиомы ушли в живую речь.</b> На уроке 8: <code>I'm glued to my screen and swamped with work and maybe feeling down a bit</code> - три выражения с карточек подряд, без пауз.</li>
+      <li><b>Все три формы будущего верны.</b> На уроке 7 <code>will</code>, <code>going to</code> и Present Continuous не перепутаны ни разу, хотя именно это было ловушкой занятия.</li>
+      <li><b>Спор, а не ответы.</b> На уроке 5 впервые возражала преподавателю: <code>I'm partly agree with you, but I think that there are different families</code> - и развёрнутый контрпример.</li>
+      <li><b>Сама поймала смысловую разницу.</b> <code>trust in yourself</code> против <code>trust your partner</code>: рассудила вслух, передумала и поправила предлог без подсказки.</li>
+      <li><b>Доля речи выросла вдвое.</b> На уроке 3 - 11 минут против 5,5 на уроке 2, впервые больше, чем у партнёра.</li>
+      <li><b>Целевая конструкция собрана без подсказки.</b> <code>I usually cook a few times a month, but these days I'm trying to cook every day</code>.</li>
+      <li><b>Свои вопросы в Guess the question построены верно.</b> Все три, со вспомогательным и нужным временем, без готового текста на экране.</li>
+    </ul>
+    <div class="note" style="margin-top:22px">
+      <strong>Узкое место переехало в артикли.</strong> Объём речи выправился: на уроке 3 доля выросла до 20 процентов, впервые больше партнёра. Теперь половина ошибок - пропущенный <code>the</code> или <code>a</code>, а предлоги и выбор времени почти ушли.
+    </div>
+  </div>
+
+  <div data-person="ivan" hidden>
+    <h3 style="margin-top:28px">Что уже работает</h3>
+    <ul class="good-list">
+      <li><b>Рабочая тема идёт без ошибок.</b> <code>Irina will work on budget integration in our system and she will do some tasks from our sprint</code> - длинное предложение, всё на месте.</li>
+      <li><b>Инициатива в диалоге.</b> Больше всех вопросов партнёру и больше всех речи среди учеников - 9,6 минуты против 7,6.</li>
+      <li><b>Самостоятельный вопрос построен верно.</b> <code>What music do you listen to?</code> - с нужным вспомогательным и предлогом на конце.</li>
+      <li><b>Шутки на английском.</b> <code>I walk my dog every day, but it's not true because she's small</code> - для этого уровня сильный признак.</li>
+      <li><b>Формулировка правила точнее учебника.</b> На уроке 2 про Present Continuous: «мы не видим конца процесса» - объясняет даже случай <code>I'm still reading this book</code> про два месяца.</li>
+    </ul>
+    <div class="note" style="margin-top:22px">
+      <strong>Узкое место - устойчивость конструкции.</strong> На знакомой лексике речь ровная, но под нагрузкой предложение теряет форму: появляется два-три глагола подряд. Помогает не новая грамматика, а готовые каркасы фраз - раздел с заготовками в шпаргалках.
+    </div>
+  </div>
+</section>
+
+<section id="oshibki">
+  <div class="sechead">
+    <h2>Ошибки</h2>
+    <p>Свежие занятия сверху. Переключатель показывает разбор выбранного участника.</p>
+  </div>
+
+  <div data-person="irina">
+    <h3><a href="urok-15.html">Урок 15 · 26 ноября</a> · 7 проверенных эпизодов</h3>
+    <div class="scroller">
+      <table>
+        <tr><th>Сказано</th><th>Лучше</th><th>Почему</th></tr>
+        <tr class="wrong"><td><code>I don't have opinion</code></td><td class="right"><code>I don't have an opinion</code></td><td>Opinion в значении отдельного мнения исчисляемое, нужен артикль.</td></tr>
+        <tr class="wrong"><td><code>That's all what I can say</code></td><td class="right"><code>That's all I can say</code></td><td>После all подойдёт that или нулевая связка. What уже содержит смысл «то, что».</td></tr>
+        <tr class="wrong"><td><code>spend time for looking</code></td><td class="right"><code>spend time looking</code></td><td>После spend time деятельность выражаем через -ing без предлога.</td></tr>
+        <tr class="wrong"><td><code>cut down some expenses</code></td><td class="right"><code>cut down on expenses</code></td><td>Для сокращения расходов употребляется cut down on. Прямое дополнение возможно с cut или reduce.</td></tr>
+        <tr class="wrong"><td><code>spend on this month</code></td><td class="right"><code>spend this month</code></td><td>This month задаёт время без предлога. Spend on требует предмета расхода.</td></tr>
+        <tr class="wrong"><td><code>if I will see something</code></td><td class="right"><code>if I see something</code></td><td>При реальном условии на будущее Present Simple идёт после if, will остаётся в результате.</td></tr>
+        <tr class="wrong"><td><code>if I will remember</code></td><td class="right"><code>if I remember</code></td><td>Та же конструкция во втором условии длинного ответа.</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div data-person="irina">
+    <h3><a href="urok-14.html">Урок 14 · 23 ноября</a> · 6 проверенных эпизодов</h3>
+    <div class="scroller">
+      <table>
+        <tr><th>Сказано</th><th>Лучше</th><th>Почему</th></tr>
+        <tr class="wrong"><td><code>I let me to eat</code></td><td class="right"><code>I let myself eat</code></td><td>Когда подлежащее и объект совпадают, нужно myself. После let + объект инфинитив идёт без to.</td></tr>
+        <tr class="wrong"><td><code>in usual day</code></td><td class="right"><code>on a typical day</code></td><td>Для конкретного типа дня употребляем on и артикль a, а обычную привычку можно выразить через normally.</td></tr>
+        <tr class="wrong"><td><code>not on the kitchen</code></td><td class="right"><code>not in the kitchen</code></td><td>Для нахождения внутри помещения нужен in.</td></tr>
+        <tr class="wrong"><td><code>a really bad service</code></td><td class="right"><code>really bad service</code></td><td>Обслуживание в ресторане в общем смысле неисчисляемое. A service обозначает отдельную услугу.</td></tr>
+        <tr class="wrong"><td><code>more easy</code></td><td class="right"><code>easier</code></td><td>Обычная сравнительная степень easy образуется через -er с заменой y на i.</td></tr>
+        <tr class="wrong"><td><code>learn Russian language</code></td><td class="right"><code>learn Russian</code></td><td>Название языка употребляется самостоятельно. Полный вариант с language требует the.</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div data-person="irina">
+    <h3>Урок 13: калька «интересно для меня» и детство в настоящем</h3>
+    <div class="scroller">
+    <table>
+      <tr><th>Сказано</th><th>Надо</th><th>Почему</th></tr>
+      <tr class="wrong"><td><code>it's not interesting for me</code></td><td class="right"><code>I'm not interested in it</code></td><td>калька; та же конструкция, что <code>not tasty for me</code> 16.11</td></tr>
+      <tr class="wrong"><td><code>I like cakes which my mom cooked for me</code> о детстве</td><td class="right"><code>I liked</code></td><td>четыре глагола подряд в настоящем при вопросе о детстве</td></tr>
+      <tr class="wrong"><td><code>I like fried potato</code></td><td class="right"><code>fried potatoes</code></td><td>картошка как блюдо во множественном</td></tr>
+      <tr class="wrong"><td><code>cakes which my mom cooked</code></td><td class="right"><code>baked</code></td><td>выпечку пекут</td></tr>
+      <tr class="wrong"><td><code>I like baked chicken</code></td><td class="right"><code>roasted chicken</code></td><td>преподаватель поправила: <code>baked</code> не о мясе</td></tr>
+      <tr class="wrong"><td><code>everything what my parents cooked</code></td><td class="right"><code>everything that</code></td><td>после <code>everything</code> идёт <code>that</code></td></tr>
+      <tr class="wrong"><td><code>I'm trying to cut down on anything</code></td><td class="right"><code>I'm not trying to cut down on anything</code></td><td><code>anything</code> требует отрицания</td></tr>
+      <tr class="wrong"><td><code>enough good salary</code></td><td class="right"><code>a good enough salary</code></td><td>порядок слов, сказала трижды</td></tr>
+      <tr class="wrong"><td><code>in good world</code></td><td class="right"><code>in a good world</code></td><td>артикль</td></tr>
+      <tr class="wrong"><td><code>How do you think?</code></td><td class="right"><code>What do you think?</code></td><td>прямая калька «как ты думаешь»</td></tr>
+      <tr class="wrong"><td><code>Is my salary enough good?</code></td><td class="right"><code>is my salary good enough?</code></td><td>тот же порядок слов</td></tr>
+      <tr class="wrong"><td><code>It's their choice, is it enough for them</code></td><td class="right"><code>whether it's enough for them</code></td><td>в придаточном прямой порядок</td></tr>
+      <tr class="wrong"><td><code>people start to eat more food at home</code></td><td class="right"><code>people are starting to eat</code></td><td>процесс, а не факт</td></tr>
+    </table>
+    </div>
+  </div>
+
+  <div data-person="irina">
+    <h3>Урок 12: шестой if will, прошедшее время и кальки вопроса</h3>
+    <div class="scroller">
+    <table>
+      <tr><th>Сказано</th><th>Надо</th><th>Почему</th></tr>
+      <tr class="wrong"><td><code>if I will wake up at 10 a.m.</code></td><td class="right"><code>if I wake up at 10 a.m.</code></td><td>шестой раз, через одно занятие после пятиминутного разбора</td></tr>
+      <tr class="wrong"><td><code>What means squats?</code></td><td class="right"><code>What do squats mean?</code></td><td>калька вопроса; та же группа, что <code>How do you think?</code> 19.11</td></tr>
+      <tr class="wrong"><td><code>it depends on the time where you are waking up</code></td><td class="right"><code>when you wake up</code></td><td><code>where</code> о месте</td></tr>
+      <tr class="wrong"><td><code>in this point of view</code></td><td class="right"><code>from this point of view</code></td><td>предлог</td></tr>
+      <tr class="wrong"><td><code>Everybody love like meat</code></td><td class="right"><code>everyone loves meat</code></td><td>лишний глагол и число</td></tr>
+      <tr class="wrong"><td><code>I was more productive early</code></td><td class="right"><code>earlier</code></td><td>сравнительная степень</td></tr>
+      <tr class="wrong"><td><code>I am going to kitchen</code></td><td class="right"><code>to the kitchen</code></td><td>артикль</td></tr>
+      <tr class="wrong"><td><code>she replaced it about a year ago</code> о переезде</td><td class="right"><code>she relocated</code> / <code>she moved</code></td><td>третье занятие подряд в зоне «сменить / заменить»</td></tr>
+      <tr class="wrong"><td><code>I don't see her for months</code></td><td class="right"><code>I haven't seen her for months</code></td><td>рассказ о прошлом сполз в настоящее</td></tr>
+      <tr class="wrong"><td><code>I just watching TV</code></td><td class="right"><code>I was just watching TV</code></td><td>там же</td></tr>
+      <tr class="wrong"><td><code>watched TV and do some chores</code></td><td class="right"><code>and did some chores</code></td><td>там же</td></tr>
+      <tr class="wrong"><td><code>and meet my other friends</code></td><td class="right"><code>and met</code></td><td>там же</td></tr>
+      <tr class="wrong"><td><code>I don't have free time</code> о выходных</td><td class="right"><code>I didn't have free time</code></td><td>там же</td></tr>
+      <tr class="wrong"><td><code>once a few months</code></td><td class="right"><code>once every few months</code></td><td>устойчивая форма</td></tr>
+      <tr class="wrong"><td><code>a sandwich with a chicken</code></td><td class="right"><code>with chicken</code></td><td>мясо неисчисляемо</td></tr>
+      <tr class="wrong"><td><code>dairy products are not tasty for me</code></td><td class="right"><code>I don't like the taste of them</code></td><td>калька</td></tr>
+      <tr class="wrong"><td><code>it hasn't a lot of calories</code></td><td class="right"><code>it doesn't have a lot of calories</code></td><td>отрицание через <code>do</code></td></tr>
+      <tr class="wrong"><td><code>sunrise time is dependent from seasons</code></td><td class="right"><code>depends on the season</code></td><td>предлог и форма</td></tr>
+      <tr class="wrong"><td><code>wake up in the same time</code></td><td class="right"><code>at the same time</code></td><td>предлог</td></tr>
+      <tr class="wrong"><td><code>my body needs a food when I'm waking up</code></td><td class="right"><code>needs food when I wake up</code></td><td>артикль и время</td></tr>
+      <tr class="wrong"><td><code>I need a few time to relax</code></td><td class="right"><code>a bit of time</code></td><td><code>few</code> только с исчисляемым</td></tr>
+      <tr class="wrong"><td><code>enough time of sleep</code></td><td class="right"><code>enough sleep</code></td><td>лишнее слово</td></tr>
+      <tr class="wrong"><td><code>gym I always visit in the morning</code></td><td class="right"><code>I always go to the gym</code></td><td>калька «посещаю зал»</td></tr>
+      <tr class="wrong"><td><code>I didn't try it in the other time</code></td><td class="right"><code>at another time</code></td><td>предлог и слово</td></tr>
+      <tr class="wrong"><td><code>all my activities reschedule</code></td><td class="right"><code>have shifted</code></td><td><code>reschedule</code> - перенести самому</td></tr>
+      <tr class="wrong"><td><code>or I should read all of it?</code></td><td class="right"><code>or should I read all of it?</code></td><td>в вопросе обратный порядок</td></tr>
+    </table>
+    </div>
+
+    <h3 style="margin-top:26px">Урок 11: второй раз change вместо replace</h3>
+    <div class="scroller">
+    <table>
+      <tr><th>Сказано</th><th>Надо</th><th>Почему</th></tr>
+      <tr class="wrong"><td><code>I can change it</code> о замене сладкого</td><td class="right"><code>I can replace it</code></td><td>та же пара, что 22.10, только наоборот</td></tr>
+      <tr class="wrong"><td><code>I will spend all my evening to climbing</code></td><td class="right"><code>I'll spend the whole evening climbing</code></td><td>после <code>spend</code> занятие герундием, без предлога</td></tr>
+      <tr class="wrong"><td><code>I have a pause for 3 months</code></td><td class="right"><code>I had a break for three months</code></td><td>время и слово</td></tr>
+      <tr class="wrong"><td><code>I have money because of them</code></td><td class="right"><code>because of it</code></td><td><code>work</code> единственного числа</td></tr>
+      <tr class="wrong"><td><code>I also eat sandwich with coffee</code></td><td class="right"><code>a sandwich</code></td><td>артикль</td></tr>
+      <tr class="wrong"><td><code>we have lunch about 2 pm</code></td><td class="right"><code>at about 2 p.m.</code></td><td>пропущен предлог</td></tr>
+      <tr class="wrong"><td><code>chicken with something else</code></td><td class="right"><code>with a side dish</code></td><td>слова не было, обошлась описанием</td></tr>
+      <tr class="wrong"><td><code>I tend to take away food</code></td><td class="right"><code>I usually get takeaway</code></td><td><code>takeaway</code> - существительное</td></tr>
+      <tr class="wrong"><td><code>when I was in England for months</code></td><td class="right"><code>for a few months</code></td><td>без определителя звучит как «месяцами»</td></tr>
+      <tr class="wrong"><td><code>I really miss chicken soup</code> о прошлом</td><td class="right"><code>I really missed</code></td><td>начало фразы в прошедшем, конец в настоящем</td></tr>
+    </table>
+    </div>
+
+    <h3 style="margin-top:26px">Урок 10: пятый повтор if will</h3>
+    <div class="scroller">
+    <table>
+      <tr><th>Сказано</th><th>Надо</th><th>Почему</th></tr>
+      <tr class="wrong"><td><code>if they say that they will do something</code></td><td class="right"><code>if they say they do something</code></td><td>пятое занятие подряд; из-за этой фразы урок встал на пять минут</td></tr>
+      <tr class="wrong"><td><code>people which you can trust</code></td><td class="right"><code>people who you can trust</code></td><td><code>which</code> о предметах, <code>who</code> о людях</td></tr>
+      <tr class="wrong"><td><code>a lot of advices</code></td><td class="right"><code>a lot of advice</code></td><td>неисчисляемое, множественного нет</td></tr>
+      <tr class="wrong"><td><code>it's not really matter for me</code></td><td class="right"><code>it doesn't really matter to me</code></td><td><code>matter</code> - глагол; то же было 05.11</td></tr>
+      <tr class="wrong"><td><code>what kind of book is it</code></td><td class="right"><code>what kind of book it is</code></td><td>в придаточном порядок прямой</td></tr>
+      <tr class="wrong"><td><code>they don't feel safety</code></td><td class="right"><code>they don't feel safe</code></td><td>после <code>feel</code> прилагательное; поправила сама</td></tr>
+      <tr class="wrong"><td><code>they are thinking with their own head</code></td><td class="right"><code>they think for themselves</code></td><td>калька и Continuous для постоянной черты</td></tr>
+      <tr class="wrong"><td><code>we will go to coffee</code></td><td class="right"><code>go for a coffee</code></td><td>устойчивое сочетание</td></tr>
+      <tr class="wrong"><td><code>feelings of other people</code></td><td class="right"><code>other people's feelings</code></td><td>притяжательная форма</td></tr>
+      <tr class="wrong"><td><code>because I finished about 10 p.m.</code></td><td class="right"><code>because I finish at about 10 p.m.</code></td><td>речь о привычке</td></tr>
+      <tr class="wrong"><td><code>I should wake up early</code></td><td class="right"><code>I have to get up early</code></td><td><code>should</code> - совет, <code>have to</code> - необходимость</td></tr>
+      <tr class="wrong"><td><code>a group in normal time</code></td><td class="right"><code>at a suitable time</code></td><td>предлог и слово</td></tr>
+      <tr class="wrong"><td><code>give the oldest child some functions</code></td><td class="right"><code>some responsibilities</code></td><td>калька «функции»</td></tr>
+      <tr class="wrong"><td><code>should care about the youngest child</code></td><td class="right"><code>take care of</code></td><td><code>care about</code> - переживать за</td></tr>
+    </table>
+    </div>
+
+    <h3 style="margin-top:26px">Урок 9: четвёртый повтор if will</h3>
+    <div class="scroller">
+    <table>
+      <tr><th>Сказано</th><th>Надо</th><th>Почему</th></tr>
+      <tr class="wrong"><td><code>if I'll have a time</code></td><td class="right"><code>if I have time</code></td><td>четвёртый раз подряд; плюс <code>time</code> здесь неисчисляемо</td></tr>
+      <tr class="wrong"><td><code>difficult to assess the help</code></td><td class="right"><code>to accept the help</code></td><td><code>assess</code> - оценивать, <code>accept</code> - принимать</td></tr>
+      <tr class="wrong"><td><code>nice to contact with them</code></td><td class="right"><code>to get in touch with them</code></td><td><code>contact</code> идёт без предлога</td></tr>
+      <tr class="wrong"><td><code>they are thinking alone</code></td><td class="right"><code>they overthink</code></td><td>калька «думают в одиночку»</td></tr>
+      <tr class="wrong"><td><code>no news except traveling</code></td><td class="right"><code>apart from travelling</code></td><td><code>except</code> исключает из уже названного</td></tr>
+      <tr class="wrong"><td><code>go to climbing</code></td><td class="right"><code>go climbing</code></td><td>после <code>go</code> занятие без предлога</td></tr>
+    </table>
+    </div>
+
+    <h3 style="margin-top:26px">Урок 8: пары похожих слов</h3>
+    <div class="scroller">
+    <table>
+      <tr><th>Сказано</th><th>Надо</th><th>Почему</th></tr>
+      <tr class="wrong"><td><code>replace our meeting</code></td><td class="right"><code>change the place</code></td><td>место меняют через <code>change</code> или <code>move</code>; <code>replace</code> - заменить саму встречу</td></tr>
+      <tr class="wrong"><td><code>you will pass it, you will take it</code></td><td class="right">только <code>pass</code></td><td><code>take</code> - сдавать, <code>pass</code> - сдать</td></tr>
+      <tr class="wrong"><td><code>imaginary</code></td><td class="right"><code>imaginative</code></td><td>воображаемый против «с воображением»</td></tr>
+      <tr class="wrong"><td><code>sensible</code> вместо чувствительного</td><td class="right"><code>sensitive</code></td><td><code>sensible</code> - здравомыслящий</td></tr>
+      <tr class="wrong"><td><code>socialized</code></td><td class="right"><code>sociable</code></td><td>общительный</td></tr>
+      <tr class="wrong"><td><code>I will going to end</code></td><td class="right"><code>I will end</code> или <code>I'm going to end</code></td><td>две формы смешаны</td></tr>
+      <tr class="wrong"><td><code>let's meet in next week</code></td><td class="right"><code>next week</code></td><td><code>in</code> перед <code>next</code> не ставится</td></tr>
+      <tr class="wrong"><td><code>I'm going to cafe</code></td><td class="right"><code>to the cafe</code></td><td>артикль</td></tr>
+    </table>
+    </div>
+
+    <h3 style="margin-top:26px">Урок 7: третий повтор if will</h3>
+    <div class="scroller">
+    <table>
+      <tr><th>Сказано</th><th>Надо</th><th>Почему</th></tr>
+      <tr class="wrong"><td><code>if I will skip one more lesson</code></td><td class="right"><code>if I skip one more lesson</code></td><td>третий раз подряд: 8, 17 и 19 октября</td></tr>
+      <tr class="wrong"><td><code>he tries to explain her</code></td><td class="right"><code>explain to her</code></td><td><code>explain</code> требует <code>to</code></td></tr>
+      <tr class="wrong"><td><code>they are argue</code></td><td class="right"><code>they are arguing</code></td><td>смешаны две формы</td></tr>
+      <tr class="wrong"><td><code>anyone in my family isn't getting married</code></td><td class="right"><code>no one in my family is getting married</code></td><td>двойное отрицание</td></tr>
+      <tr class="wrong"><td><code>Me, my family and me are going to go</code></td><td class="right"><code>My family and I are going to go</code></td><td>порядок и падеж</td></tr>
+      <tr class="wrong"><td><code>so much plans on my life</code></td><td class="right"><code>so many plans in my life</code></td><td>исчисляемое и предлог</td></tr>
+      <tr class="wrong"><td><code>I'm going to visit dance class</code></td><td class="right"><code>go to a dance class</code></td><td>калька «посетить занятие»</td></tr>
+      <tr class="wrong"><td><code>it's six lesson today</code></td><td class="right"><code>the sixth lesson</code></td><td>порядковое числительное</td></tr>
+      <tr class="wrong"><td><code>nowadays it's really problem</code></td><td class="right"><code>it's a real problem</code></td><td>артикль и часть речи</td></tr>
+      <tr class="wrong"><td><code>The same like it's now</code></td><td class="right"><code>the same as it is now</code></td><td>союз</td></tr>
+    </table>
+    </div>
+
+    <h3 style="margin-top:26px">Урок 6: повтор старой ошибки</h3>
+    <div class="scroller">
+    <table>
+      <tr><th>Сказано</th><th>Надо</th><th>Почему</th></tr>
+      <tr class="wrong"><td><code>if it will be only mom or only dad</code></td><td class="right"><code>if there is only mom or only dad</code></td><td>повтор ошибки от 8 октября: после <code>if</code> будущее не ставится</td></tr>
+      <tr class="wrong"><td><code>attention for children</code></td><td class="right"><code>attention to children</code></td><td>предлог</td></tr>
+      <tr class="wrong"><td><code>attention from both of parents</code></td><td class="right"><code>from both parents</code></td><td><code>of</code> лишнее</td></tr>
+      <tr class="wrong"><td><code>all of his time to work</code></td><td class="right"><code>all of their time working</code></td><td>местоимение и форма глагола</td></tr>
+      <tr class="wrong"><td><code>make some home tasks</code></td><td class="right"><code>do household chores</code></td><td><code>make</code> вместо <code>do</code>, калька</td></tr>
+      <tr class="wrong"><td><code>don't have a contact to other family members</code></td><td class="right"><code>don't keep in touch with them</code></td><td>калька</td></tr>
+      <tr class="wrong"><td><code>the intimate family</code></td><td class="right"><code>the immediate family</code></td><td>похожие слова, разные значения</td></tr>
+    </table>
+    </div>
+
+    <h3 style="margin-top:26px">Урок 5: прошедшее время и ложные друзья</h3>
+    <div class="scroller">
+    <table>
+      <tr><th>Сказано</th><th>Надо</th><th>Почему</th></tr>
+      <tr class="wrong"><td><code>a good parent should be careful</code></td><td class="right"><code>should be caring</code></td><td><code>careful</code> - осторожный, <code>caring</code> - заботливый</td></tr>
+      <tr class="wrong"><td><code>I wake up early</code> (о вчера)</td><td class="right"><code>I woke up early</code></td><td>рассказ о прошедшем дне, пять случаев подряд</td></tr>
+      <tr class="wrong"><td><code>I was going to some places</code></td><td class="right"><code>I went to different places</code></td><td>то же</td></tr>
+      <tr class="wrong"><td><code>similar that my grandma's family</code></td><td class="right"><code>similar to</code></td><td>предлог, дважды за урок</td></tr>
+      <tr class="wrong"><td><code>I'm partly agree with you</code></td><td class="right"><code>I partly agree</code></td><td><code>agree</code> - глагол, <code>be</code> не нужен</td></tr>
+      <tr class="wrong"><td><code>they don't give her any independent</code></td><td class="right"><code>any independence</code></td><td>часть речи</td></tr>
+      <tr class="wrong"><td><code>it's not too much people</code></td><td class="right"><code>not too many people</code></td><td>исчисляемое</td></tr>
+      <tr class="wrong"><td><code>I have not a standard family</code></td><td class="right"><code>I don't have</code></td><td>отрицание смыслового глагола</td></tr>
+      <tr class="wrong"><td><code>we got one blood</code></td><td class="right"><code>we share the same blood</code></td><td>калька</td></tr>
+      <tr class="wrong"><td><code>go out from city</code></td><td class="right"><code>get out of the city</code></td><td>предлог и артикль</td></tr>
+    </table>
+    </div>
+
+    <h3 style="margin-top:26px">Урок 4: разговор без опоры</h3>
+    <div class="scroller">
+    <table>
+      <tr><th>Сказано</th><th>Надо</th><th>Почему</th></tr>
+      <tr class="wrong"><td><code>if we will work with Omsk</code></td><td class="right"><code>if we work with Omsk</code></td><td>после <code>if</code> и <code>when</code> берётся настоящее</td></tr>
+      <tr class="wrong"><td><code>She knew that she will meet him</code></td><td class="right"><code>she would meet him</code></td><td>согласование времён в прошлом</td></tr>
+      <tr class="wrong"><td><code>it lets me to have a plan</code></td><td class="right"><code>it lets me have a plan</code></td><td>после <code>let</code> инфинитив без <code>to</code></td></tr>
+      <tr class="wrong"><td><code>make me a coffee</code></td><td class="right"><code>make myself a coffee</code></td><td>возвратное местоимение</td></tr>
+      <tr class="wrong"><td><code>it's difficult to me</code></td><td class="right"><code>difficult for me</code></td><td>предлог, дважды за урок</td></tr>
+      <tr class="wrong"><td><code>I get shower</code></td><td class="right"><code>I take a shower</code></td><td>сочетание и артикль</td></tr>
+      <tr class="wrong"><td><code>activities is orientated for people who works</code></td><td class="right"><code>are oriented towards people who work</code></td><td>согласование и предлог</td></tr>
+      <tr class="wrong"><td><code>working for one or two</code></td><td class="right"><code>working until one or two</code></td><td>предлог времени</td></tr>
+      <tr class="wrong"><td><code>I forget how will be habit</code></td><td class="right"><code>how to say habit</code></td><td>калька «как будет»</td></tr>
+      <tr class="wrong"><td><code>not spray my attention</code></td><td class="right"><code>not spread my attention thin</code></td><td>калька «распылять»</td></tr>
+    </table>
+    </div>
+
+    <h3 style="margin-top:26px">Урок 3: артикли</h3>
+    <div class="scroller">
+    <table>
+      <tr><th>Сказано</th><th>Надо</th><th>Почему</th></tr>
+      <tr class="wrong"><td><code>I'm working at office</code></td><td class="right"><code>at the office</code></td><td>определённый артикль с местом работы</td></tr>
+      <tr class="wrong"><td><code>I have office</code></td><td class="right"><code>I have an office</code></td><td>неопределённый при первом упоминании</td></tr>
+      <tr class="wrong"><td><code>Plan trip because it's comfortable</code></td><td class="right"><code>A planned trip</code></td><td>артикль и форма причастия</td></tr>
+      <tr class="wrong"><td><code>lakes on Altai</code></td><td class="right"><code>in Altai</code></td><td>регион - <code>in</code></td></tr>
+      <tr class="wrong"><td><code>there wasn't any people</code></td><td class="right"><code>there weren't any people</code></td><td><code>people</code> всегда множественное</td></tr>
+      <tr class="wrong"><td><code>a place where were only we</code></td><td class="right"><code>where there were only us</code></td><td>придаточное требует <code>there</code>, падеж <code>us</code></td></tr>
+      <tr class="wrong"><td><code>it makes me more freedom</code></td><td class="right"><code>it gives me more freedom</code></td><td><code>make</code> так не сочетается</td></tr>
+      <tr class="wrong"><td><code>all what I'm eating</code></td><td class="right"><code>everything I eat</code></td><td>сочетания <code>all what</code> не бывает</td></tr>
+      <tr class="wrong"><td><code>in climbing zone</code></td><td class="right"><code>on a climbing trip</code></td><td>калька</td></tr>
+      <tr class="wrong"><td><code>to have a lot of attention</code></td><td class="right"><code>to pay attention</code></td><td>устойчивое сочетание</td></tr>
+    </table>
+    </div>
+
+    <h3 style="margin-top:26px">Урок 2: выбор времени и артикли</h3>
+    <div class="scroller">
+    <table>
+      <tr><th>Сказано</th><th>Надо</th><th>Почему</th></tr>
+      <tr class="wrong"><td><code>now I get a qualification</code></td><td class="right"><code>now I'm getting a qualification</code></td><td>процесс идёт сейчас</td></tr>
+      <tr class="wrong"><td><code>I'm starting work at 9</code></td><td class="right"><code>I start work at 9</code></td><td>расписание - это routine</td></tr>
+      <tr class="wrong"><td><code>I work as IT specialist</code></td><td class="right"><code>as an IT specialist</code></td><td>артикль перед профессией</td></tr>
+      <tr class="wrong"><td><code>a degree in economics in university</code></td><td class="right"><code>at university</code></td><td>учебное заведение как место</td></tr>
+      <tr class="wrong"><td><code>explain me something</code></td><td class="right"><code>explain something to me</code></td><td><code>explain</code> требует <code>to</code></td></tr>
+      <tr class="wrong"><td><code>I don't have enough competition</code></td><td class="right"><code>enough qualification</code></td><td>похожие слова, разные значения</td></tr>
+      <tr class="wrong"><td><code>It can be work alone on dark time</code></td><td class="right"><code>working alone in the dark</code></td><td>форма глагола и устойчивое сочетание</td></tr>
+      <tr class="wrong"><td><code>in a home suit</code></td><td class="right"><code>home clothes</code></td><td>калька с «домашний костюм»</td></tr>
+      <tr class="wrong"><td><code>I speak Russian language at home</code></td><td class="right"><code>I speak Russian</code></td><td><code>language</code> лишнее</td></tr>
+      <tr class="wrong"><td><code>something that I don't see he should eat</code></td><td class="right"><code>something I don't think he should eat</code></td><td>конструкция распалась</td></tr>
+    </table>
+    </div>
+
+    <h3 style="margin-top:26px">Урок 1: предлоги</h3>
+    <div class="scroller">
+    <table>
+      <tr><th>Сказано</th><th>Надо</th><th>Почему</th></tr>
+      <tr class="wrong"><td><code>I have a bit work</code></td><td class="right"><code>a bit of work</code></td><td>неразрывное сочетание</td></tr>
+      <tr class="wrong"><td><code>I listen different music</code></td><td class="right"><code>listen to music</code></td><td>глагол без <code>to</code> не работает</td></tr>
+      <tr class="wrong"><td><code>I have a degree, it's math</code></td><td class="right"><code>a degree in maths</code></td><td>после <code>degree</code> и <code>qualification</code> всегда <code>in</code></td></tr>
+      <tr class="wrong"><td><code>different than anything I do</code></td><td class="right"><code>different from</code></td><td><code>than</code> - американизм, на экзамене лучше <code>from</code></td></tr>
+      <tr class="wrong"><td><code>women on the picture</code></td><td class="right"><code>in the picture</code></td><td>люди внутри изображения</td></tr>
+      <tr class="wrong"><td><code>he is in plane</code></td><td class="right"><code>on a plane</code></td><td>транспорт, в который заходят, - <code>on</code></td></tr>
+    </table>
+    </div>
+
+    <h3 style="margin-top:26px">Кальки с русского</h3>
+    <div class="scroller">
+    <table>
+      <tr><th>Сказано</th><th>Надо</th><th>Почему</th></tr>
+      <tr class="wrong"><td><code>It needs too much responsibility</code></td><td class="right"><code>It involves / requires</code></td><td><code>need</code> в этом значении не употребляется</td></tr>
+      <tr class="wrong"><td><code>Manicure Master</code></td><td class="right"><code>a nail technician</code></td><td>название профессии не переводится дословно</td></tr>
+      <tr class="wrong"><td><code>interesting actions</code></td><td class="right"><code>interesting activities</code></td><td><code>action</code> - это поступок, не занятие</td></tr>
+      <tr class="wrong"><td><code>I have trainings</code></td><td class="right"><code>I work out</code></td><td><code>training</code> - процесс обучения, не занятие в зале</td></tr>
+    </table>
+    </div>
+
+    <h3 style="margin-top:26px">Грамматика</h3>
+    <div class="scroller">
+    <table>
+      <tr><th>Сказано</th><th>Надо</th><th>Почему</th></tr>
+      <tr class="wrong"><td><code>she study English</code></td><td class="right"><code>she studies</code></td><td>-s в третьем лице</td></tr>
+      <tr class="wrong"><td><code>I never work in medicine</code></td><td class="right"><code>I would never work</code></td><td>гипотетическое, а не привычка</td></tr>
+      <tr class="wrong"><td><code>I go to bed before midnight usually</code></td><td class="right"><code>I usually go to bed</code></td><td>короткие наречия частотности - перед глаголом</td></tr>
+      <tr class="wrong"><td><code>she ran his own company</code></td><td class="right"><code>he runs his own company</code></td><td>пол героя и время пересказа</td></tr>
+      <tr class="wrong"><td><code>I'm a... take an exam?</code></td><td class="right"><code>I'm taking an exam</code></td><td>Continuous о запланированном</td></tr>
+      <tr class="wrong"><td><code>go to bar</code></td><td class="right"><code>go to a bar</code></td><td>артикль перед счётным существительным</td></tr>
+    </table>
+    </div>
+
+    <h3 style="margin-top:26px">Домашняя работа 1 октября: 31 из 40</h3>
+    <div class="scroller">
+    <table>
+      <tr><th>Написано</th><th>Надо</th><th>Почему</th></tr>
+      <tr class="wrong"><td><code>How is the new course go?</code></td><td class="right"><code>is the new course going</code></td><td>после <code>is</code> глагол обязан принять <code>-ing</code></td></tr>
+      <tr class="wrong"><td><code>I trains to be a nurse</code></td><td class="right"><code>I'm training to be a nurse</code></td><td><code>-s</code> только к he/she/it, и состояние временное</td></tr>
+      <tr class="wrong"><td><code>How often does Jane do to the gym?</code></td><td class="right"><code>does Jane go</code></td><td>смысловой глагол задан в скобках</td></tr>
+      <tr class="wrong"><td><code>Why you studying English? - do</code></td><td class="right">пропущено <code>are</code></td><td><code>-ing</code> требует <code>be</code>, а не <code>do</code></td></tr>
+      <tr class="wrong"><td><code>I hope that I pass my exams</code> → исправила</td><td class="right">предложение было верным</td><td>три верных предложения исправлены «на всякий случай»</td></tr>
+    </table>
+    </div>
+
+    <div class="note" style="margin-top:22px">
+      <strong>Одна ошибка не грамматическая, а на слух:</strong> <code>walk</code> и <code>watch</code> схлопнулись, получилось <code>I watch my dog</code>. Разводятся по гласной: <code>walk</code> - длинное «о» и немая <code>l</code>, <code>watch</code> - короткое «а» с «ч» на конце.
+    </div>
+  </div>
+
+  <div data-person="ivan" hidden>
+    <h3><a href="urok-15.html">Урок 15 · 26 ноября</a> · 9 проверенных эпизодов</h3>
+    <div class="scroller">
+      <table>
+        <tr><th>Сказано</th><th>Лучше</th><th>Почему</th></tr>
+        <tr class="wrong"><td><code>I go … and play</code></td><td class="right"><code>I went … and played</code></td><td>Рассказ о конкретном прошедшем вторнике требует Past Simple для обоих действий.</td></tr>
+        <tr class="wrong"><td><code>show value your work</code></td><td class="right"><code>show the value of your work</code></td><td>Связь между value и work выражает of. The указывает на стоимость конкретной работы.</td></tr>
+        <tr class="wrong"><td><code>exchange one to another one</code></td><td class="right"><code>exchange one thing for another</code></td><td>For вводит то, что получаем в обмен.</td></tr>
+        <tr class="wrong"><td><code>spend time for search</code></td><td class="right"><code>spend time looking for a better deal</code></td><td>После spend time идёт -ing. For входит в глагольное сочетание look for.</td></tr>
+        <tr class="wrong"><td><code>first deal what I can see</code></td><td class="right"><code>the first deal I see</code></td><td>Нужно the first. Для придаточного подходит that или нулевая связка.</td></tr>
+        <tr class="wrong"><td><code>float expenses</code></td><td class="right"><code>variable expenses</code></td><td>Variable expenses покрывает траты, сумма которых меняется. Float здесь расход не описывает.</td></tr>
+        <tr class="wrong"><td><code>on winter / on summer</code></td><td class="right"><code>in winter / in summer</code></td><td>С временами года употребляется in, с днями и датами on.</td></tr>
+        <tr class="wrong"><td><code>in this month</code></td><td class="right"><code>this month</code></td><td>С this + период в обстоятельстве времени предлог обычно опускают.</td></tr>
+        <tr class="wrong"><td><code>buy it by impulse</code></td><td class="right"><code>buy it on impulse</code></td><td>Устойчивый предлог on. Верная форма прозвучала после подсказки.</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div data-person="ivan" hidden>
+    <h3><a href="urok-14.html">Урок 14 · 23 ноября</a> · 10 проверенных эпизодов</h3>
+    <div class="scroller">
+      <table>
+        <tr><th>Сказано</th><th>Лучше</th><th>Почему</th></tr>
+        <tr class="wrong"><td><code>visited my friends for birthday</code></td><td class="right"><code>went to a friend's birthday party</code></td><td>For birthday оставляет неясным, о чьём дне рождения речь и что именно происходило.</td></tr>
+        <tr class="wrong"><td><code>at out city in village</code></td><td class="right"><code>in a village outside the city</code></td><td>Outside the city обозначает место за городом. Для деревни как места используем in a village.</td></tr>
+        <tr class="wrong"><td><code>I'm just relaxed and did nothing</code></td><td class="right"><code>I just relaxed and did nothing</code></td><td>В рассказе об однократных действиях оба глагола идут в Past Simple. I'm relaxed описывает текущее состояние.</td></tr>
+        <tr class="wrong"><td><code>in past</code></td><td class="right"><code>in the past</code></td><td>Это устойчивое сочетание с the.</td></tr>
+        <tr class="wrong"><td><code>right now I don't try new dishes for love it</code></td><td class="right"><code>I'm not trying any new dishes at the moment</code></td><td>Речь о том, чем сейчас не занимаешься. Продолжение to find something I like передаёт цель, если её нужно назвать.</td></tr>
+        <tr class="wrong"><td><code>in microwave</code></td><td class="right"><code>in the microwave</code></td><td>Конкретный прибор в ситуации требует артикля.</td></tr>
+        <tr class="wrong"><td><code>bad service is affect on</code></td><td class="right"><code>bad service affects the experience</code></td><td>Affect здесь смысловой глагол. Be и on лишние. С существительным возможен вариант has an effect on.</td></tr>
+        <tr class="wrong"><td><code>if service will be not so bad</code></td><td class="right"><code>if the service is better</code></td><td>В реальном условии на будущее после if ставим настоящее. Для воображаемого изменения подойдёт would be better if the service were better.</td></tr>
+        <tr class="wrong"><td><code>It should be choice of all of people</code></td><td class="right"><code>It should be everyone's choice</code></td><td>Everyone's choice передаёт право выбора каждого. В all of people отсутствует определитель.</td></tr>
+        <tr class="wrong"><td><code>someone don't like cook</code></td><td class="right"><code>some people don't like cooking</code></td><td>Someone требует doesn't. Для общего утверждения удобно some people + don't like cooking.</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div data-person="ivan" hidden>
+    <h3>Урок 13: вопросы в Continuous и stative verbs</h3>
+    <div class="scroller">
+    <table>
+      <tr><th>Сказано</th><th>Надо</th><th>Почему</th></tr>
+      <tr class="wrong"><td><code>What take vitamins or food suppliers at the moment?</code></td><td class="right"><code>Are you taking vitamins or food supplements?</code></td><td>Continuous не собран, и слово не то</td></tr>
+      <tr class="wrong"><td><code>Are you needed to buy any food today?</code></td><td class="right"><code>Do you need to buy any food today?</code></td><td><code>need</code> - stative verb, Continuous не бывает</td></tr>
+      <tr class="wrong"><td><code>I don't try to cut something</code></td><td class="right"><code>I'm not trying to cut down on anything</code></td><td>вопрос был в Continuous</td></tr>
+      <tr class="wrong"><td><code>in this moment</code></td><td class="right"><code>at the moment</code></td><td>предлог</td></tr>
+      <tr class="wrong"><td><code>where you have normally lunch</code></td><td class="right"><code>where do you normally have lunch</code></td><td>порядок слов; исправился сам с третьей попытки</td></tr>
+      <tr class="wrong"><td><code>I don't want to be a chief</code></td><td class="right"><code>a chef</code></td><td><code>chief</code> - это начальник</td></tr>
+      <tr class="wrong"><td><code>it was hard work today</code></td><td class="right"><code>it was a hard day at work</code></td><td>преподаватель подсказала фразу</td></tr>
+      <tr class="wrong"><td><code>I usually eat on my breakfast</code></td><td class="right"><code>for breakfast I usually have</code></td><td>предлог</td></tr>
+      <tr class="wrong"><td><code>I don't connect my return to home with some dishes</code></td><td class="right"><code>I don't associate coming home with any particular dish</code></td><td>калька</td></tr>
+      <tr class="wrong"><td><code>because this is really experimental</code> о блюдах</td><td class="right"><code>because they are</code></td><td>число</td></tr>
+      <tr class="wrong"><td><code>visitors are paid a lot of tips</code></td><td class="right"><code>visitors pay a lot in tips</code></td><td>залог наоборот</td></tr>
+      <tr class="wrong"><td><code>it creates bad atmosphere</code></td><td class="right"><code>a bad atmosphere</code></td><td>артикль</td></tr>
+      <tr class="wrong"><td><code>an obligation from the restaurant</code></td><td class="right"><code>an obligation on the customer</code></td><td>предлог и смысл</td></tr>
+    </table>
+    </div>
+  </div>
+
+  <div data-person="ivan" hidden>
+    <h3>Урок 11: неисчисляемые и предлоги времени</h3>
+    <div class="scroller">
+    <table>
+      <tr><th>Сказано</th><th>Надо</th><th>Почему</th></tr>
+      <tr class="wrong"><td><code>a lot of works</code></td><td class="right"><code>a lot of work</code></td><td>неисчисляемое</td></tr>
+      <tr class="wrong"><td><code>a little bit chores</code></td><td class="right"><code>a few chores</code></td><td>повтор ошибки 05.11</td></tr>
+      <tr class="wrong"><td><code>I take break from climbing</code></td><td class="right"><code>I'm taking a break</code></td><td>артикль и время</td></tr>
+      <tr class="wrong"><td><code>I have more working</code></td><td class="right"><code>more work</code></td><td>существительное</td></tr>
+      <tr class="wrong"><td><code>I had a late time for my sleep</code></td><td class="right"><code>I went to bed late</code></td><td>калька</td></tr>
+      <tr class="wrong"><td><code>two eggs with piece of chicken</code></td><td class="right"><code>with a piece of chicken</code></td><td>артикль</td></tr>
+      <tr class="wrong"><td><code>this is don't matter for me so much like meat</code></td><td class="right"><code>it doesn't matter to me as much as meat</code></td><td><code>matter</code> - глагол, сравнение через <code>as ... as</code></td></tr>
+      <tr class="wrong"><td><code>I have breakfast through 30 minutes when I get up</code></td><td class="right"><code>30 minutes after I get up</code></td><td>предлог и союз</td></tr>
+      <tr class="wrong"><td><code>if I don't have train</code></td><td class="right"><code>training</code></td><td>слово не то</td></tr>
+      <tr class="wrong"><td><code>around 2 hours 2 o'clock</code></td><td class="right"><code>at around 2 o'clock</code></td><td>две формы времени подряд</td></tr>
+      <tr class="wrong"><td><code>If you have a good mood I can make dish in home</code></td><td class="right"><code>If I'm in a good mood I can cook a dish at home</code></td><td>местоимение, артикль, предлог</td></tr>
+      <tr class="wrong"><td><code>I really like top with duck</code></td><td class="right"><code>topping</code></td><td>слово урока без окончания</td></tr>
+      <tr class="wrong"><td><code>Sean said about Italian food</code></td><td class="right"><code>Sean talked about</code></td><td>после <code>say</code> не бывает <code>about</code></td></tr>
+      <tr class="wrong"><td><code>difference level of glucose</code></td><td class="right"><code>a difference in the glucose level</code></td><td>конструкция не собрана</td></tr>
+    </table>
+    </div>
+
+    <h3 style="margin-top:26px">Урок 10: формы после worth и артикли</h3>
+    <div class="scroller">
+    <table>
+      <tr><th>Сказано</th><th>Надо</th><th>Почему</th></tr>
+      <tr class="wrong"><td><code>it's worth to read it</code></td><td class="right"><code>it's worth reading it</code></td><td>после <code>worth</code> только герундий; сказал дважды подряд</td></tr>
+      <tr class="wrong"><td><code>I didn't read it</code></td><td class="right"><code>I haven't read it</code></td><td>результат важен сейчас - Present Perfect</td></tr>
+      <tr class="wrong"><td><code>this book has high rating</code></td><td class="right"><code>has a high rating</code></td><td>артикль</td></tr>
+      <tr class="wrong"><td><code>I am oldest child</code></td><td class="right"><code>I am the oldest child</code></td><td>артикль перед превосходной степенью</td></tr>
+      <tr class="wrong"><td><code>I am more responsibility than my sister</code></td><td class="right"><code>more responsible</code></td><td>существительное вместо прилагательного</td></tr>
+      <tr class="wrong"><td><code>people who know they aim and goal</code></td><td class="right"><code>know their aims and goals</code></td><td>притяжательное вместо личного</td></tr>
+      <tr class="wrong"><td><code>do what they must do for catch it</code></td><td class="right"><code>to achieve them</code></td><td>предлог вместо инфинитива, и <code>catch</code> вместо <code>achieve</code></td></tr>
+      <tr class="wrong"><td><code>what another people say</code></td><td class="right"><code>what other people tell them</code></td><td><code>another</code> с множественным, и <code>say</code> вместо <code>tell</code></td></tr>
+      <tr class="wrong"><td><code>people who can't take place</code></td><td class="right"><code>can't find their place</code></td><td><code>take place</code> - происходить</td></tr>
+      <tr class="wrong"><td><code>I don't have strong plans</code></td><td class="right"><code>no particular plans</code></td><td>слово не то</td></tr>
+      <tr class="wrong"><td><code>I get a little bit of expectation</code></td><td class="right"><code>they have high expectations of me</code></td><td>калька</td></tr>
+    </table>
+    </div>
+
+    <h3 style="margin-top:26px">Урок 9: согласование и кальки</h3>
+    <div class="scroller">
+    <table>
+      <tr><th>Сказано</th><th>Надо</th><th>Почему</th></tr>
+      <tr class="wrong"><td><code>They don't need to prove his ability</code></td><td class="right"><code>their ability</code></td><td>местоимение не согласовано, трижды за урок</td></tr>
+      <tr class="wrong"><td><code>a little bit chores</code></td><td class="right"><code>a few chores</code></td><td><code>a little bit</code> не идёт с исчисляемым</td></tr>
+      <tr class="wrong"><td><code>Some many chores</code></td><td class="right"><code>quite a few chores</code></td><td>две меры количества подряд</td></tr>
+      <tr class="wrong"><td><code>She overthinking something</code></td><td class="right"><code>she overthinks</code></td><td>пропущено окончание</td></tr>
+      <tr class="wrong"><td><code>all of people on our work</code></td><td class="right"><code>everyone at work</code></td><td>лишнее <code>of</code> и предлог</td></tr>
+      <tr class="wrong"><td><code>you can't change your mood in short time</code></td><td class="right"><code>you can change it quickly</code></td><td>отрицание перевернуло смысл</td></tr>
+      <tr class="wrong"><td><code>She doesn't stand the ground</code></td><td class="right"><code>stand her ground</code></td><td>притяжательное вместо артикля</td></tr>
+      <tr class="wrong"><td><code>Stay on the open opinion</code></td><td class="right"><code>keeps an open mind</code></td><td>калька</td></tr>
+      <tr class="wrong"><td><code>go to station who do it</code></td><td class="right"><code>a station that does it</code></td><td><code>who</code> только о людях</td></tr>
+    </table>
+    </div>
+
+    <h3 style="margin-top:26px">Урок 3</h3>
+    <div class="scroller">
+    <table>
+      <tr><th>Сказано</th><th>Надо</th><th>Почему</th></tr>
+      <tr class="wrong"><td><code>I think I found hidden gem</code></td><td class="right"><code>found a hidden gem</code></td><td>артикль</td></tr>
+      <tr class="wrong"><td><code>I usually don't have sleep</code></td><td class="right"><code>I don't get enough sleep</code></td><td>устойчивое сочетание</td></tr>
+      <tr class="wrong"><td><code>I prefer music after books</code></td><td class="right"><code>music to books</code></td><td>после <code>prefer</code> идёт <code>to</code></td></tr>
+      <tr class="wrong"><td><code>a small cosy cohe local</code></td><td class="right"><code>a small cosy local cafe</code></td><td>порядок слов</td></tr>
+      <tr class="wrong"><td><code>I just like crowded places</code> (о нелюбви)</td><td class="right"><code>I don't like crowded places</code></td><td>потеряно отрицание</td></tr>
+      <tr class="wrong"><td><code>I try to take baths and stay in and go out</code></td><td class="right">предложение распадается</td><td>три действия без связи</td></tr>
+      <tr class="wrong"><td><code>Because I like the magic, it will be interesting and planes for me</code></td><td class="right">предложение распадается</td><td>конструкция не собрана</td></tr>
+    </table>
+    </div>
+
+    <h3 style="margin-top:26px">Урок 2</h3>
+    <div class="scroller">
+    <table>
+      <tr><th>Сказано</th><th>Надо</th><th>Почему</th></tr>
+      <tr class="wrong"><td><code>plans for every my weekend</code></td><td class="right"><code>for every weekend</code></td><td>притяжательное и <code>every</code> не совмещаются</td></tr>
+      <tr class="wrong"><td><code>I feel myself irritated</code></td><td class="right"><code>I feel irritated</code></td><td>калька с «чувствую себя»</td></tr>
+      <tr class="wrong"><td><code>explain same things for a lot of times</code></td><td class="right"><code>the same things many times</code></td><td>артикль и счёт раз</td></tr>
+      <tr class="wrong"><td><code>I don't catch this question</code></td><td class="right"><code>I don't get this question</code></td><td>трижды за урок, калька</td></tr>
+      <tr class="wrong"><td><code>I don't know what does it mean</code></td><td class="right"><code>what it means</code></td><td>в придаточном порядок слов прямой</td></tr>
+      <tr class="wrong"><td><code>This is something where I don't expect</code></td><td class="right"><code>something I don't expect</code></td><td><code>where</code> лишнее</td></tr>
+      <tr class="wrong"><td><code>Do you want take a course</code></td><td class="right"><code>want to take</code></td><td>пропущено <code>to</code></td></tr>
+      <tr class="wrong"><td><code>He's working an important project</code></td><td class="right"><code>working on a project</code></td><td>предлог</td></tr>
+      <tr class="wrong"><td><code>a qualification in third field</code></td><td class="right"><code>in that field</code></td><td>оговорка при чтении</td></tr>
+    </table>
+    </div>
+
+    <h3 style="margin-top:26px">Урок 1: артикли и формы существительных</h3>
+    <div class="scroller">
+    <table>
+      <tr><th>Сказано</th><th>Надо</th><th>Почему</th></tr>
+      <tr class="wrong"><td><code>I like reading book</code></td><td class="right"><code>reading books</code></td><td>книги вообще - множественное число</td></tr>
+      <tr class="wrong"><td><code>I walk around in evening</code></td><td class="right"><code>in the evening</code></td><td>части суток идут с <code>the</code></td></tr>
+      <tr class="wrong"><td><code>work for multinational company</code></td><td class="right"><code>for a multinational company</code></td><td>артикль перед счётным существительным</td></tr>
+      <tr class="wrong"><td><code>I need qualification in English language</code></td><td class="right"><code>a qualification in English</code></td><td>артикль, и <code>language</code> здесь лишнее</td></tr>
+      <tr class="wrong"><td><code>more than one work in part-time</code></td><td class="right"><code>more than one part-time job</code></td><td><code>work</code> неисчисляемое, счёт идёт через <code>job</code></td></tr>
+    </table>
+    </div>
+
+    <h3 style="margin-top:26px">Структура предложения</h3>
+    <div class="scroller">
+    <table>
+      <tr><th>Сказано</th><th>Надо</th><th>Почему</th></tr>
+      <tr class="wrong"><td><code>He is have often travel around abroad to work</code></td><td class="right"><code>He often travels abroad for work</code></td><td>один смысловой глагол на предложение</td></tr>
+      <tr class="wrong"><td><code>He is a civil engineer and work for a company</code></td><td class="right"><code>and works for a company</code></td><td>второй глагол тоже согласуется с подлежащим</td></tr>
+      <tr class="wrong"><td><code>I have to answer this question or not?</code></td><td class="right"><code>Do I have to answer this question?</code></td><td>вопрос начинается со вспомогательного</td></tr>
+      <tr class="wrong"><td><code>What kind of company you would never work for?</code></td><td class="right"><code>would you never work for</code></td><td>подлежащее после <code>would</code></td></tr>
+      <tr class="wrong"><td><code>Irina plays tennis and have a walk</code></td><td class="right"><code>and has a walk</code></td><td>-s сохраняется у всех глаголов подряд</td></tr>
+    </table>
+    </div>
+
+    <h3 style="margin-top:26px">Слова и выражения</h3>
+    <div class="scroller">
+    <table>
+      <tr><th>Сказано</th><th>Надо</th><th>Почему</th></tr>
+      <tr class="wrong"><td><code>I never like to work as an analytics</code></td><td class="right"><code>as an analyst</code></td><td><code>analytics</code> - это аналитика как область</td></tr>
+      <tr class="wrong"><td><code>a qualification in the engineer science</code></td><td class="right"><code>in engineering</code></td><td>название области</td></tr>
+      <tr class="wrong"><td><code>He studies as an accountant</code></td><td class="right"><code>He trains as an accountant</code></td><td><code>study</code> не сочетается с <code>as</code> в этом смысле</td></tr>
+      <tr class="wrong"><td><code>I don't catch this question</code></td><td class="right"><code>I don't get this question</code></td><td>калька с «не улавливаю»</td></tr>
+      <tr class="wrong"><td><code>I don't have imagination</code></td><td class="right"><code>I have no imagination</code></td><td>устойчивая конструкция</td></tr>
+      <tr class="wrong"><td><code>I had some training today morning</code></td><td class="right"><code>this morning</code></td><td>«сегодня утром» - это <code>this morning</code></td></tr>
+      <tr class="wrong"><td><code>right now I prepare for this lesson</code></td><td class="right"><code>I'm preparing</code></td><td><code>right now</code> требует Continuous</td></tr>
+      <tr class="wrong"><td><code>I don't think about it</code></td><td class="right"><code>I haven't thought about it</code></td><td>о том, чего ещё не делал, - Present Perfect</td></tr>
+    </table>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Разбор собран из записи урока по транскрипту с разделением голосов. Полные тексты - в Obsidian, в папке Хобби / Английский.
+</footer>
+
+</div>
+
+<script>
+(function () {
+  var buttons = { irina: document.getElementById('btn-irina'), ivan: document.getElementById('btn-ivan') };
+
+  function apply(person) {
+    document.querySelectorAll('[data-person]').forEach(function (el) {
+      el.hidden = el.dataset.person !== person;
+    });
+    Object.keys(buttons).forEach(function (key) {
+      buttons[key].setAttribute('aria-pressed', String(key === person));
+    });
+    try { localStorage.setItem('english-dashboard-person', person); } catch (e) {}
+  }
+
+  Object.keys(buttons).forEach(function (key) {
+    buttons[key].addEventListener('click', function () { apply(key); });
+  });
+
+  var saved = null;
+  try { saved = localStorage.getItem('english-dashboard-person'); } catch (e) {}
+  apply(saved === 'ivan' ? 'ivan' : 'irina');
+})();
+</script>
+</body>
+</html>
